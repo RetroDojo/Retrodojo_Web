@@ -1,16 +1,16 @@
 {
   "title": "RetroDojo Daily Data Pulse",
   "subtitle": "Automated snapshot of key datasets",
-  "generatedAt": "2026-12-10T22:10:52.837Z",
+  "generatedAt": "2026-12-11T23:03:00.135Z",
   "results": [
     {
       "id": "systems",
       "label": "Systems Catalog",
       "type": "file",
       "location": "src/data/systems.json",
-      "startedAt": "2026-12-10T22:10:49.976Z",
+      "startedAt": "2026-12-11T23:02:57.145Z",
       "ok": false,
-      "completedAt": "2026-12-10T22:10:49.977Z",
+      "completedAt": "2026-12-11T23:02:57.146Z",
       "durationMs": 1,
       "error": "ENOENT: no such file or directory, open '/home/runner/work/Retrodojo_Web/Retrodojo_Web/src/data/systems.json'"
     },
@@ -19,9 +19,9 @@
       "label": "Device Database",
       "type": "file",
       "location": "src/data/devices.json",
-      "startedAt": "2026-12-10T22:10:49.977Z",
+      "startedAt": "2026-12-11T23:02:57.146Z",
       "ok": false,
-      "completedAt": "2026-12-10T22:10:49.977Z",
+      "completedAt": "2026-12-11T23:02:57.146Z",
       "durationMs": 0,
       "error": "ENOENT: no such file or directory, open '/home/runner/work/Retrodojo_Web/Retrodojo_Web/src/data/devices.json'"
     },
@@ -30,9 +30,9 @@
       "label": "Chipset Matrix",
       "type": "file",
       "location": "src/data/chipsets.json",
-      "startedAt": "2026-12-10T22:10:49.977Z",
+      "startedAt": "2026-12-11T23:02:57.146Z",
       "ok": false,
-      "completedAt": "2026-12-10T22:10:49.977Z",
+      "completedAt": "2026-12-11T23:02:57.146Z",
       "durationMs": 0,
       "error": "ENOENT: no such file or directory, open '/home/runner/work/Retrodojo_Web/Retrodojo_Web/src/data/chipsets.json'"
     },
@@ -41,9 +41,9 @@
       "label": "Benchmark Scores",
       "type": "file",
       "location": "src/data/benchmarks.json",
-      "startedAt": "2026-12-10T22:10:49.977Z",
+      "startedAt": "2026-12-11T23:02:57.146Z",
       "ok": false,
-      "completedAt": "2026-12-10T22:10:49.977Z",
+      "completedAt": "2026-12-11T23:02:57.146Z",
       "durationMs": 0,
       "error": "ENOENT: no such file or directory, open '/home/runner/work/Retrodojo_Web/Retrodojo_Web/src/data/benchmarks.json'"
     },
@@ -52,21 +52,21 @@
       "label": "RetroAchievements News",
       "type": "url",
       "location": "https://retroachievements.org/rss-news",
-      "startedAt": "2026-12-10T22:10:49.977Z",
+      "startedAt": "2026-12-11T23:02:57.146Z",
       "ok": true,
       "httpStatus": 200,
-      "completedAt": "2026-12-10T22:10:50.449Z",
-      "durationMs": 472,
+      "completedAt": "2026-12-11T23:02:57.477Z",
+      "durationMs": 331,
       "summary": {
         "kind": "array",
         "count": 20
       },
       "previewRows": [
+        "pubDate: Fri, 11 Dec 2026 18:02:22 +0000 | link: retroachievements:news:2444",
+        "pubDate: Fri, 11 Dec 2026 00:09:21 +0000 | link: retroachievements:news:2443",
         "pubDate: Thu, 10 Dec 2026 22:03:45 +0000 | link: https://retroachievements.org",
         "pubDate: Mon, 07 Dec 2026 15:38:29 +0000 | link: retroachievements:news:2441",
-        "pubDate: Sun, 06 Dec 2026 19:49:17 +0000 | link: https://retroachievements.org",
-        "pubDate: Sun, 06 Dec 2026 17:27:24 +0000 | link: retroachievements:news:2439",
-        "pubDate: Wed, 02 Dec 2026 15:23:18 +0000 | link: retroachievements:news:2438"
+        "pubDate: Sun, 06 Dec 2026 19:49:17 +0000 | link: https://retroachievements.org"
       ]
     },
     {
@@ -74,11 +74,11 @@
       "label": "RetroHandhelds.gg News",
       "type": "url",
       "location": "https://retrohandhelds.gg/news/",
-      "startedAt": "2026-12-10T22:10:50.449Z",
+      "startedAt": "2026-12-11T23:02:57.477Z",
       "ok": true,
       "httpStatus": 200,
-      "completedAt": "2026-12-10T22:10:50.696Z",
-      "durationMs": 247,
+      "completedAt": "2026-12-11T23:02:57.701Z",
+      "durationMs": 224,
       "summary": {
         "kind": "array",
         "count": 12
@@ -96,11 +96,11 @@
       "label": "Retro Game Corps Newsletter",
       "type": "url",
       "location": "https://buttondown.com/retrogamecorps/rss",
-      "startedAt": "2026-12-10T22:10:50.696Z",
+      "startedAt": "2026-12-11T23:02:57.701Z",
       "ok": true,
       "httpStatus": 200,
-      "completedAt": "2026-12-10T22:10:50.873Z",
-      "durationMs": 177,
+      "completedAt": "2026-12-11T23:02:57.888Z",
+      "durationMs": 187,
       "summary": {
         "kind": "array",
         "count": 30
@@ -118,11 +118,11 @@
       "label": "Retro Game Corps Feed",
       "type": "url",
       "location": "https://retrogamecorps.com/feed/",
-      "startedAt": "2026-12-10T22:10:50.873Z",
+      "startedAt": "2026-12-11T23:02:57.888Z",
       "ok": true,
       "httpStatus": 200,
-      "completedAt": "2026-12-10T22:10:51.002Z",
-      "durationMs": 129,
+      "completedAt": "2026-12-11T23:02:58.079Z",
+      "durationMs": 191,
       "summary": {
         "kind": "array",
         "count": 10
@@ -140,11 +140,11 @@
       "label": "Joey's Retro Handhelds Latest News",
       "type": "url",
       "location": "https://www.joeysretrohandhelds.com/latest-news/",
-      "startedAt": "2026-12-10T22:10:51.002Z",
+      "startedAt": "2026-12-11T23:02:58.079Z",
       "ok": true,
       "httpStatus": 200,
-      "completedAt": "2026-12-10T22:10:51.161Z",
-      "durationMs": 159,
+      "completedAt": "2026-12-11T23:02:58.377Z",
+      "durationMs": 298,
       "summary": {
         "kind": "array",
         "count": 7
@@ -162,11 +162,11 @@
       "label": "Anbernic Official",
       "type": "url",
       "location": "https://anbernic.com/",
-      "startedAt": "2026-12-10T22:10:51.161Z",
+      "startedAt": "2026-12-11T23:02:58.377Z",
       "ok": true,
       "httpStatus": 200,
-      "completedAt": "2026-12-10T22:10:51.473Z",
-      "durationMs": 312,
+      "completedAt": "2026-12-11T23:02:59.003Z",
+      "durationMs": 626,
       "summary": {
         "kind": "array",
         "count": 12
@@ -184,11 +184,11 @@
       "label": "Retro Dodo News",
       "type": "url",
       "location": "https://retrododo.com/tag/news/",
-      "startedAt": "2026-12-10T22:10:51.473Z",
+      "startedAt": "2026-12-11T23:02:59.003Z",
       "ok": true,
       "httpStatus": 200,
-      "completedAt": "2026-12-10T22:10:51.668Z",
-      "durationMs": 195,
+      "completedAt": "2026-12-11T23:02:59.246Z",
+      "durationMs": 243,
       "summary": {
         "kind": "array",
         "count": 10
@@ -196,9 +196,9 @@
       "previewRows": [
         "headline: Join Our Free Newsletter Community | url: https://retrododo.com/tag/news/",
         "headline: Retro Gaming News | url: https://retrododo.com/tag/news/",
-        "headline: The Legend Of Mario: Ocarina Of Time 3D Combines Two Legendary N64 Games | url: https://retrododo.com/tag/news/",
-        "headline: QuzucritteRs Handheld Lets You Collect &amp; Battle Creatures By Scanning QR Codes | url: https://retrododo.com/tag/news/",
-        "headline: The FPGB Mini Could Be Restocked Tomorrow With &quot;A Stable Supply&quot; | url: https://retrododo.com/tag/news/"
+        "headline: Earthworm Jim 1 &amp; 2 Arrive On M64/N64 Alongside Driving Strikers 64 | url: https://retrododo.com/tag/news/",
+        "headline: Dad Builds Retro Games Console That Stops The &#39;I Need To Find A Save Point&#39; Problem | url: https://retrododo.com/tag/news/",
+        "headline: RetroFold Is A New Free PS1 Emulator For iPhone Duo That Doesn&#39;t Need A BIOS File | url: https://retrododo.com/tag/news/"
       ]
     },
     {
@@ -206,11 +206,11 @@
       "label": "AYANEO Community Brand",
       "type": "url",
       "location": "https://www.ayaneo.com/community/brand",
-      "startedAt": "2026-12-10T22:10:51.668Z",
+      "startedAt": "2026-12-11T23:02:59.246Z",
       "ok": true,
       "httpStatus": 200,
-      "completedAt": "2026-12-10T22:10:52.496Z",
-      "durationMs": 828,
+      "completedAt": "2026-12-11T23:02:59.815Z",
+      "durationMs": 569,
       "summary": {
         "kind": "array",
         "count": 12
@@ -228,11 +228,11 @@
       "label": "AYANEO Product",
       "type": "url",
       "location": "https://www.ayaneo.com/product",
-      "startedAt": "2026-12-10T22:10:52.496Z",
+      "startedAt": "2026-12-11T23:02:59.815Z",
       "ok": true,
       "httpStatus": 200,
-      "completedAt": "2026-12-10T22:10:52.625Z",
-      "durationMs": 129,
+      "completedAt": "2026-12-11T23:02:59.911Z",
+      "durationMs": 96,
       "summary": {
         "kind": "array",
         "count": 10
@@ -250,10 +250,10 @@
       "label": "AYN Discord Signals",
       "type": "discord",
       "location": "discord:guild:717181357109018694",
-      "startedAt": "2026-12-10T22:10:52.625Z",
+      "startedAt": "2026-12-11T23:02:59.911Z",
       "ok": false,
-      "completedAt": "2026-12-10T22:10:52.837Z",
-      "durationMs": 212,
+      "completedAt": "2026-12-11T23:03:00.135Z",
+      "durationMs": 224,
       "error": "Discord API 403 Forbidden for channel official-news"
     }
   ]
