@@ -1,16 +1,16 @@
 {
   "title": "RetroDojo Daily Data Pulse",
   "subtitle": "Automated snapshot of key datasets",
-  "generatedAt": "2026-12-21T14:38:05.084Z",
+  "generatedAt": "2026-12-22T13:42:36.105Z",
   "results": [
     {
       "id": "systems",
       "label": "Systems Catalog",
       "type": "file",
       "location": "src/data/systems.json",
-      "startedAt": "2026-12-21T14:38:02.483Z",
+      "startedAt": "2026-12-22T13:42:32.465Z",
       "ok": false,
-      "completedAt": "2026-12-21T14:38:02.483Z",
+      "completedAt": "2026-12-22T13:42:32.465Z",
       "durationMs": 0,
       "error": "ENOENT: no such file or directory, open '/home/runner/work/Retrodojo_Web/Retrodojo_Web/src/data/systems.json'"
     },
@@ -19,9 +19,9 @@
       "label": "Device Database",
       "type": "file",
       "location": "src/data/devices.json",
-      "startedAt": "2026-12-21T14:38:02.483Z",
+      "startedAt": "2026-12-22T13:42:32.465Z",
       "ok": false,
-      "completedAt": "2026-12-21T14:38:02.484Z",
+      "completedAt": "2026-12-22T13:42:32.466Z",
       "durationMs": 1,
       "error": "ENOENT: no such file or directory, open '/home/runner/work/Retrodojo_Web/Retrodojo_Web/src/data/devices.json'"
     },
@@ -30,9 +30,9 @@
       "label": "Chipset Matrix",
       "type": "file",
       "location": "src/data/chipsets.json",
-      "startedAt": "2026-12-21T14:38:02.484Z",
+      "startedAt": "2026-12-22T13:42:32.466Z",
       "ok": false,
-      "completedAt": "2026-12-21T14:38:02.484Z",
+      "completedAt": "2026-12-22T13:42:32.466Z",
       "durationMs": 0,
       "error": "ENOENT: no such file or directory, open '/home/runner/work/Retrodojo_Web/Retrodojo_Web/src/data/chipsets.json'"
     },
@@ -41,9 +41,9 @@
       "label": "Benchmark Scores",
       "type": "file",
       "location": "src/data/benchmarks.json",
-      "startedAt": "2026-12-21T14:38:02.484Z",
+      "startedAt": "2026-12-22T13:42:32.466Z",
       "ok": false,
-      "completedAt": "2026-12-21T14:38:02.484Z",
+      "completedAt": "2026-12-22T13:42:32.466Z",
       "durationMs": 0,
       "error": "ENOENT: no such file or directory, open '/home/runner/work/Retrodojo_Web/Retrodojo_Web/src/data/benchmarks.json'"
     },
@@ -52,21 +52,21 @@
       "label": "RetroAchievements News",
       "type": "url",
       "location": "https://retroachievements.org/rss-news",
-      "startedAt": "2026-12-21T14:38:02.484Z",
+      "startedAt": "2026-12-22T13:42:32.466Z",
       "ok": true,
       "httpStatus": 200,
-      "completedAt": "2026-12-21T14:38:02.840Z",
-      "durationMs": 356,
+      "completedAt": "2026-12-22T13:42:32.890Z",
+      "durationMs": 424,
       "summary": {
         "kind": "array",
         "count": 20
       },
       "previewRows": [
+        "pubDate: Mon, 21 Dec 2026 16:40:41 +0000 | link: retroachievements:news:2452",
         "pubDate: Mon, 21 Dec 2026 11:31:22 +0000 | link: retroachievements:news:2451",
         "pubDate: Fri, 18 Dec 2026 20:51:04 +0000 | link: https://retroachievements.org",
         "pubDate: Wed, 16 Dec 2026 17:48:23 +0000 | link: retroachievements:news:2449",
-        "pubDate: Wed, 16 Dec 2026 13:31:32 +0000 | link: retroachievements:news:2448",
-        "pubDate: Mon, 14 Dec 2026 19:05:57 +0000 | link: retroachievements:news:2447"
+        "pubDate: Wed, 16 Dec 2026 13:31:32 +0000 | link: retroachievements:news:2448"
       ]
     },
     {
@@ -74,21 +74,21 @@
       "label": "RetroHandhelds.gg News",
       "type": "url",
       "location": "https://retrohandhelds.gg/news/",
-      "startedAt": "2026-12-21T14:38:02.840Z",
+      "startedAt": "2026-12-22T13:42:32.890Z",
       "ok": true,
       "httpStatus": 200,
-      "completedAt": "2026-12-21T14:38:03.063Z",
-      "durationMs": 223,
+      "completedAt": "2026-12-22T13:42:32.990Z",
+      "durationMs": 100,
       "summary": {
         "kind": "array",
         "count": 12
       },
       "previewRows": [
         "headline: News | url: https://retrohandhelds.gg/news/",
+        "headline: Christmas Comes Early: Retroid Shows Off the Pocket Flip 3 in Four Colors | url: https://retrohandhelds.gg/news/",
+        "headline: Slot Advance Finally Makes its Way to the Everdrive Pro | url: https://retrohandhelds.gg/news/",
         "headline: Retro Handhelds Weekly: Retroid Pocket Flip 3 Surprise, RG 47G1 Launch, and RG DDS Updates | url: https://retrohandhelds.gg/news/",
-        "headline: Latest Anbernic RG DDS Update Adds Azahar RF, New Turnip Driver, and More | url: https://retrohandhelds.gg/news/",
-        "headline: Retroid’s Not Done Yet: Here’s Our First Look at the Retroid Pocket Flip 3 | url: https://retrohandhelds.gg/news/",
-        "headline: Anbernic RG 47G1 Goes on Sale on December 19 for $140 | url: https://retrohandhelds.gg/news/"
+        "headline: Latest Anbernic RG DDS Update Adds Azahar RF, New Turnip Driver, and More | url: https://retrohandhelds.gg/news/"
       ]
     },
     {
@@ -96,11 +96,11 @@
       "label": "Retro Game Corps Newsletter",
       "type": "url",
       "location": "https://buttondown.com/retrogamecorps/rss",
-      "startedAt": "2026-12-21T14:38:03.063Z",
+      "startedAt": "2026-12-22T13:42:32.990Z",
       "ok": true,
       "httpStatus": 200,
-      "completedAt": "2026-12-21T14:38:03.223Z",
-      "durationMs": 160,
+      "completedAt": "2026-12-22T13:42:33.486Z",
+      "durationMs": 496,
       "summary": {
         "kind": "array",
         "count": 30
@@ -118,11 +118,11 @@
       "label": "Retro Game Corps Feed",
       "type": "url",
       "location": "https://retrogamecorps.com/feed/",
-      "startedAt": "2026-12-21T14:38:03.223Z",
+      "startedAt": "2026-12-22T13:42:33.486Z",
       "ok": true,
       "httpStatus": 200,
-      "completedAt": "2026-12-21T14:38:03.344Z",
-      "durationMs": 121,
+      "completedAt": "2026-12-22T13:42:33.592Z",
+      "durationMs": 106,
       "summary": {
         "kind": "array",
         "count": 10
@@ -140,11 +140,11 @@
       "label": "Joey's Retro Handhelds Latest News",
       "type": "url",
       "location": "https://www.joeysretrohandhelds.com/latest-news/",
-      "startedAt": "2026-12-21T14:38:03.344Z",
+      "startedAt": "2026-12-22T13:42:33.592Z",
       "ok": true,
       "httpStatus": 200,
-      "completedAt": "2026-12-21T14:38:03.537Z",
-      "durationMs": 193,
+      "completedAt": "2026-12-22T13:42:34.344Z",
+      "durationMs": 752,
       "summary": {
         "kind": "array",
         "count": 7
@@ -162,11 +162,11 @@
       "label": "Anbernic Official",
       "type": "url",
       "location": "https://anbernic.com/",
-      "startedAt": "2026-12-21T14:38:03.537Z",
+      "startedAt": "2026-12-22T13:42:34.344Z",
       "ok": true,
       "httpStatus": 200,
-      "completedAt": "2026-12-21T14:38:03.849Z",
-      "durationMs": 312,
+      "completedAt": "2026-12-22T13:42:34.687Z",
+      "durationMs": 343,
       "summary": {
         "kind": "array",
         "count": 12
@@ -184,11 +184,11 @@
       "label": "Retro Dodo News",
       "type": "url",
       "location": "https://retrododo.com/tag/news/",
-      "startedAt": "2026-12-21T14:38:03.849Z",
+      "startedAt": "2026-12-22T13:42:34.687Z",
       "ok": true,
       "httpStatus": 200,
-      "completedAt": "2026-12-21T14:38:04.126Z",
-      "durationMs": 277,
+      "completedAt": "2026-12-22T13:42:34.750Z",
+      "durationMs": 63,
       "summary": {
         "kind": "array",
         "count": 10
@@ -196,9 +196,9 @@
       "previewRows": [
         "headline: Join Our Free Newsletter Community | url: https://retrododo.com/tag/news/",
         "headline: Retro Gaming News | url: https://retrododo.com/tag/news/",
-        "headline: Retroid Teases New Pocket Flip 3 Handheld Dropping In 2027 | url: https://retrododo.com/tag/news/",
-        "headline: The First GameCube Emulator For The PS3 Is Coming Soon | url: https://retrododo.com/tag/news/",
-        "headline: Pokémon Burning Sky Brings A Survival Horror Feel In New Fan Game | url: https://retrododo.com/tag/news/"
+        "headline: &quot;2027 Will Be The Year Of The ModRetro GBA&quot;, States CEO | url: https://retrododo.com/tag/news/",
+        "headline: The ModRetro Chromatic Gets Save States, Checkpoints and Rewind Features | url: https://retrododo.com/tag/news/",
+        "headline: Retroid Teases New Pocket Flip 3 Handheld Dropping In 2027 | url: https://retrododo.com/tag/news/"
       ]
     },
     {
@@ -206,11 +206,11 @@
       "label": "AYANEO Community Brand",
       "type": "url",
       "location": "https://www.ayaneo.com/community/brand",
-      "startedAt": "2026-12-21T14:38:04.126Z",
+      "startedAt": "2026-12-22T13:42:34.750Z",
       "ok": true,
       "httpStatus": 200,
-      "completedAt": "2026-12-21T14:38:04.753Z",
-      "durationMs": 627,
+      "completedAt": "2026-12-22T13:42:35.366Z",
+      "durationMs": 616,
       "summary": {
         "kind": "array",
         "count": 12
@@ -228,11 +228,11 @@
       "label": "AYANEO Product",
       "type": "url",
       "location": "https://www.ayaneo.com/product",
-      "startedAt": "2026-12-21T14:38:04.753Z",
+      "startedAt": "2026-12-22T13:42:35.366Z",
       "ok": true,
       "httpStatus": 200,
-      "completedAt": "2026-12-21T14:38:04.883Z",
-      "durationMs": 130,
+      "completedAt": "2026-12-22T13:42:35.462Z",
+      "durationMs": 96,
       "summary": {
         "kind": "array",
         "count": 10
@@ -250,10 +250,10 @@
       "label": "AYN Discord Signals",
       "type": "discord",
       "location": "discord:guild:717181357109018694",
-      "startedAt": "2026-12-21T14:38:04.883Z",
+      "startedAt": "2026-12-22T13:42:35.462Z",
       "ok": false,
-      "completedAt": "2026-12-21T14:38:05.084Z",
-      "durationMs": 201,
+      "completedAt": "2026-12-22T13:42:36.105Z",
+      "durationMs": 643,
       "error": "Discord API 403 Forbidden for channel official-news"
     }
   ]
